@@ -1,0 +1,6 @@
+Term ID,Term Name,Definition,Domain,Status,Owner,Last Updated
+PH-001,Active Pharmaceutical Ingredient (API),Any substance or mixture of substances intended to be used in the manufacture of a drug (medicinal) product and that, when used in the production of a drug, becomes an active ingredient of the drug product.,Manufacturing,Approved,Quality Assurance,2025-06-01
+PH-002,Good Manufacturing Practice (GMP),A system for ensuring that products are consistently produced and controlled according to quality standards.,Compliance,Approved,Regulatory Affairs,2025-06-01
+PH-003,Clinical Trial,A research study that explores whether a medical strategy, treatment, or device is safe and effective for humans.,R&D,Approved,Clinical Operations,2025-06-01
+PH-004,Adverse Event (AE),Any untoward medical occurrence in a patient or clinical investigation subject administered a pharmaceutical product and which does not necessarily have to have a causal relationship with this treatment.,Pharmacovigilance,Approved,Safety Team,2025-06-01
+...
